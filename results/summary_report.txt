@@ -1,0 +1,38 @@
+
+IZVRŠNI IZVEŠTAJ - OVA_Ovary Klasifikacija
+================================================================================
+
+PODACI:
+  - Ukupno instanci: 1545
+  - Ukupno atributa: 10935
+  - Broj klasa: 2
+  - Trening skup: 1236 instanci
+  - Test skup: 309 instanci
+
+PREPROCESIRANJE:
+  - Popunjavanje nedostajućih vrednosti: Ne
+  - Standardizacija: Da (Z-score)
+  - Enkodiranje: Ne
+
+TESTIRANO ALGORITAMA: 7
+  Decision Tree, Random Forest, SVM, Naive Bayes, K-Nearest Neighbors, Logistic Regression, Gradient Boosting
+
+NAJBOLJI MODEL (SVI ATRIBUTI):
+  Model: Gradient Boosting
+  Accuracy: 0.9547
+  Precision: 0.9539
+  Recall: 0.9547
+  F1-Score: 0.9519
+
+REDUKCIJA ATRIBUTA:
+  PCA (95% varijanse): 10935 → 711 atributa
+  SelectKBest (F-test): 10935 → 50 atributa
+  SelectKBest (MI): 10935 → 50 atributa
+
+NAJBOLJA KOMBINACIJA:
+  Model: Random Forest
+  Skup: SelectKBest (MI)
+  Accuracy: 0.9579
+  F1-Score: 0.9556
+
+================================================================================
